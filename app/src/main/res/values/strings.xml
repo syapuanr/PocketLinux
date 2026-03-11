@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketLinux</string>
+    <string name="setup_title">Setup PocketLinux</string>
+    <string name="terminal_title">Terminal</string>
+</resources>
